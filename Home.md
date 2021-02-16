@@ -1,4 +1,4 @@
-# Project Documentation for the Grocery App 
+![](https://raw.githubusercontent.com/skellyr/grocery/main/pics/use-case-1.png)# Project Documentation for the Grocery App 
 
 [Functional Requirements Document](https://github.com/skellyr/grocery/wiki/Functional-Requirements-Document)
 
