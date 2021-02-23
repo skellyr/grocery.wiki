@@ -7,3 +7,5 @@
 [Use-Case Diagram](https://github.com/skellyr/grocery/wiki/Use-Case-Diagram)
 
 [Improved Use-Case Diagram](https://github.com/skellyr/grocery/wiki/Improved-Use-Case-Diagram)
+
+![](https://github.com/skellyr/grocery/blob/main/use-case-%232.png)
