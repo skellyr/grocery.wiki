@@ -5,3 +5,5 @@
 [Non-Functional Requirements Document](https://github.com/skellyr/grocery/wiki/Non-Functional-Requirements-Document)
 
 [Use-Case Diagram](https://github.com/skellyr/grocery/wiki/Use-Case-Diagram)
+
+[Improved Use-Case Diagram](https://github.com/skellyr/grocery/wiki/Improved-Use-Case-Diagram)
