@@ -11,3 +11,6 @@
 |7| A user should be able to check shopping list|High|Include in #1|
 |8| A user should be able to find items|High|Include in #1|
 |9| A user should be able to place items in cart|Med|Include in #1|
+|10| A user should be able to pay with cash|High|Include in #2|
+|11| A user should be able to pay with credit|High|Include in #2|
+|12| A user should be able to pay with debit|High|Include in #2|
